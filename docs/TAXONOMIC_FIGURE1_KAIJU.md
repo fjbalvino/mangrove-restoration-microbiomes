@@ -163,3 +163,16 @@ New files provide orchestration, input checks, the classification-range summary
 and reference checks. The narrative-generation helper from the original delivery
 is not a model dependency; manuscript editing is maintained separately in the
 [Kaiju Methods and Results document](https://docs.google.com/document/d/1nWVin9A9jxw1PLKotcAT4cCFsbWKnu2nN2qqlSeflm4).
+
+## Additional inference for panel D
+
+The [panel D extension](../workflow/03_taxonomic_structure/kaiju/v1/panel_d/README.md)
+tests each unique fraction by partial RDA conditional on the other two
+components. At each depth, 9,999 reduced-model residual permutations are
+restricted within locality for stage/ECI and within stage for locality. BH
+correction covers all nine tests. Locality is supported at 20 cm (q = 0.00675)
+and 40 cm (q = 0.00360); all other component-by-depth q values are at least
+0.17406. These are additional exploratory conditional tests, not tests of
+differences between depths or of the rescaled display shares. The corrected
+figure is embedded in the Kaiju Methods and Results document; the original
+Kraken implementation and existing Kaiju fractions remain unchanged.

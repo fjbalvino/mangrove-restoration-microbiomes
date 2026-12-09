@@ -99,3 +99,11 @@ completas se generan localmente. El historial de scripts se verifica con
 El renderizador v1 registra explícitamente cero candidatos bimodales y no crea
 una ordenación vacía. Está diseñado para esta cohorte y esta versión de la matriz;
 si cambian los datos o criterios, crear otra versión y revisar sus controles.
+
+## Inferencia del panel D
+
+La extensión [panel_d/](panel_d/README.md) añade pruebas de RDA parcial para las
+nueve contribuciones únicas, con corrección BH, sin cambiar las fracciones
+originales. Localidad recibe apoyo a 20 y 40 cm; los demás componentes no.
+Incluye el nuevo renderizador con el 2.5% en negritas y las instrucciones para
+regenerar la figura con sus símbolos de significancia.
