@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETED",
+  "version": "kaiju-v1",
+  "source_reference_commit": "bb1fb1e092219dc1716f02710afce3634adface8",
+  "validation_date_cdmx": "2026-12-08",
+  "external_input_hashes_checked": 76,
+  "canonical_outputs_rebuilt_and_identical": 5,
+  "kraken_benchmark_comparisons_passed": 7,
+  "independent_numerical_checks_passed": 28,
+  "reference_checks_passed": 54,
+  "precision_check_permutations": 9999,
+  "classification_rerun": false,
+  "rendered_panels": "B-D",
+  "existing_output_rejected": true,
+  "altered_input_rejected": true,
+  "computational_sources_byte_identical": 6,
+  "matrices_and_figures_published": false,
+  "r_installer_existing_versions_preserved": true
+}

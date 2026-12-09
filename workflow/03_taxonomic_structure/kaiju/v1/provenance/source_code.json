@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "kraken_reference_commit": "bb1fb1e092219dc1716f02710afce3634adface8",
+  "files": [
+    {
+      "path": "code/14_validar_independientemente.py",
+      "source_package_path": "14_figura1_Kaiju_20261208_181236/codigo/14_validar_independientemente.py",
+      "sha256": "4874a5c64e19ca3027889230a258aeeca032567509c9dc6e99c5ae0b7d3e4b4a",
+      "byte_identical": true
+    },
+    {
+      "path": "code/14_render_figura1_Kaiju.py",
+      "source_package_path": "14_figura1_Kaiju_20261208_181236/codigo/14_render_figura1_Kaiju.py",
+      "sha256": "d338a9fd8214c61e92cc47099d582e25513a7214f688fcac1980e6248e5b8471",
+      "byte_identical": true
+    },
+    {
+      "path": "code/14_figura1_Kaiju.R",
+      "source_package_path": "14_figura1_Kaiju_20261208_181236/codigo/14_figura1_Kaiju.R",
+      "sha256": "9ce3381d6a0bb7bad6d60471ab50beaa4fa4d96bcb7e759ddfad289847c639b1",
+      "byte_identical": true
+    },
+    {
+      "path": "code/14_precision_permutaciones.R",
+      "source_package_path": "14_figura1_Kaiju_20261208_181236/codigo/14_precision_permutaciones.R",
+      "sha256": "0d51735f657cc156493dfe54c3f09eb23cd350925f286920508e31f6ba88cf50",
+      "byte_identical": true
+    },
+    {
+      "path": "code/13_depurar_matriz_Kaiju.py",
+      "source_package_path": "13_depurar_matriz_Kaiju_20261208/codigo/13_depurar_matriz_Kaiju.py",
+      "sha256": "10b3c522fd153362159c8482af304ef51f4a73f98afc05d15a7f4648e615bd02",
+      "byte_identical": true
+    },
+    {
+      "path": "provenance/11_kaiju_cf51.py",
+      "source_package_path": "08_consolidar_taxonomia_Kaiju_20261208/codigo_historico/11_kaiju_cf51.py",
+      "sha256": "1294444b25e49977d58481de1f3674e7bd32c09eea1ec6d6aa39a20d3bc80f75",
+      "byte_identical": true
+    }
+  ]
+}

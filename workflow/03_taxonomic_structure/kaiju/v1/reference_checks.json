@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "purpose": "Compact reproducibility fixture, not an input to the fitted models",
+  "source_run": "14_figura1_Kaiju_20261208_181236",
+  "tables": [
+    {
+      "file": "run_summary.csv",
+      "where": {},
+      "values": {
+        "n_samples": 51.0,
+        "n_profiles": 17.0,
+        "n_taxa": 22220.0,
+        "n_screen_abundance": 22090.0,
+        "n_screen_SD": 22090.0,
+        "n_candidates": 0.0,
+        "read_pairs": 819442897.0,
+        "n_permutations_rows": 998.0,
+        "n_permutations_profiles": 999.0
+      }
+    },
+    {
+      "file": "kaiju_hill_tests.csv",
+      "where": {
+        "response": "q0_richness",
+        "role": "primary"
+      },
+      "values": {
+        "F": 0.912159089417835,
+        "p_value": 0.452,
+        "q_BH": 0.452
+      }
+    },
+    {
+      "file": "kaiju_hill_tests.csv",
+      "where": {
+        "response": "q1_exp_shannon",
+        "role": "primary"
+      },
+      "values": {
+        "F": 1.06706032632024,
+        "p_value": 0.443,
+        "q_BH": 0.452
+      }
+    },
+    {
+      "file": "kaiju_hill_tests.csv",
+      "where": {
+        "response": "q2_inverse_simpson",
+        "role": "primary"
+      },
+      "values": {
+        "F": 2.88273168627077,
+        "p_value": 0.093,
+        "q_BH": 0.279
+      }
+    },
+    {
+      "file": "kaiju_full_composition.csv",
+      "where": {
+        "term": "restoration4"
+      },
+      "values": {
+        "F": 2.21678395370244,
+        "R2": 0.114990846354293,
+        "p_value": 0.0540540540540541
+      }
+    },
+    {
+      "file": "kaiju_full_dispersion.csv",
+      "where": {},
+      "values": {
+        "F": 0.250045650323763,
+        "p_value": 0.72972972972973
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 5,
+        "component": "restoration4"
+      },
+      "values": {
+        "unique_adjusted_R2": 0.106410357686728,
+        "relative_share_percent": 56.67429074463
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 5,
+        "component": "ECI_PC1"
+      },
+      "values": {
+        "unique_adjusted_R2": -0.00574257133260425,
+        "relative_share_percent": 0.0
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 5,
+        "component": "locality"
+      },
+      "values": {
+        "unique_adjusted_R2": 0.0813473650630897,
+        "relative_share_percent": 43.32570925537
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 20,
+        "component": "restoration4"
+      },
+      "values": {
+        "unique_adjusted_R2": 0.0440679045954596,
+        "relative_share_percent": 12.5348645151572
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 20,
+        "component": "ECI_PC1"
+      },
+      "values": {
+        "unique_adjusted_R2": 0.00892489615192293,
+        "relative_share_percent": 2.53863588711973
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 20,
+        "component": "locality"
+      },
+      "values": {
+        "unique_adjusted_R2": 0.298569871048331,
+        "relative_share_percent": 84.926499597723
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 40,
+        "component": "restoration4"
+      },
+      "values": {
+        "unique_adjusted_R2": 0.0272613459044789,
+        "relative_share_percent": 5.77827627931957
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 40,
+        "component": "ECI_PC1"
+      },
+      "values": {
+        "unique_adjusted_R2": 0.0390286714034122,
+        "relative_share_percent": 8.27246193103924
+      }
+    },
+    {
+      "file": "kaiju_full_varpart.csv",
+      "where": {
+        "depth_cm": 40,
+        "component": "locality"
+      },
+      "values": {
+        "unique_adjusted_R2": 0.405500263853417,
+        "relative_share_percent": 85.9492617896412
+      }
+    }
+  ],
+  "classification_ranges": {
+    "classified_any_rank": {
+      "min_percent": 12.38894709133543,
+      "max_percent": 21.001653530875583,
+      "mean_sample_percent": 16.46136082228611,
+      "min_sample": "CC1_2",
+      "max_sample": "TX6_3"
+    },
+    "retained_bacterial_archaeal_species": {
+      "min_percent": 9.63135785618148,
+      "max_percent": 16.32239885520281,
+      "mean_sample_percent": 12.814715739148633,
+      "min_sample": "CC1_2",
+      "max_sample": "TX6_3"
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "external_inputs": true,
+  "source_bundle": "13_depurar_matriz_Kaiju_20261208",
+  "files": [
+    {
+      "path": "08_kaiju_species_counts_pairs.tsv",
+      "bytes": 4904209,
+      "sha256": "7c1ff4385efe7aa4956497d0e06da3443bdaa5c5fe5273d31e6e0bae9bb25aca"
+    },
+    {
+      "path": "08_metadata_51.csv",
+      "bytes": 68037,
+      "sha256": "01f8b4d19178e12fcbf3386430c73aebe39f08de431c5d86ae89c3287a73c2ba"
+    },
+    {
+      "path": "08_resumen_muestra_rango.tsv",
+      "bytes": 16479,
+      "sha256": "9e97f0d0148a53ac6ea742b0b05583c6de8c9fdcc4537b022bb2cff4e52fcacb"
+    },
+    {
+      "path": "09_Kaiju_NCBI_linajes.tsv",
+      "bytes": 10428053,
+      "sha256": "28500299d398aeb17a3b788b0438cbf5e3cced65070c16d4bc7ebe4fb151ef8e"
+    },
+    {
+      "path": "09_nodes_subset.tsv",
+      "bytes": 631104,
+      "sha256": "464719ab7429e425a5bbb5d82600427192849844909a70c576ef8cc8a34e86cb"
+    },
+    {
+      "path": "tablas_originales/05676b9adc21152b_TX6_2.species.tsv.gz",
+      "bytes": 368279,
+      "sha256": "9d50b1166f4f49847544f68c8c4cd7125c6a226132fec501971c8acff06e3324"
+    },
+    {
+      "path": "tablas_originales/081a048115a38b69_CZ4_3.species.tsv.gz",
+      "bytes": 367476,
+      "sha256": "7f2f51e89960c1d77255289e22a42c5ce7c556d730ddb601351c7a68789437e4"
+    },
+    {
+      "path": "tablas_originales/0a6c63d994afe3e7_CZ1_1.species.tsv.gz",
+      "bytes": 370038,
+      "sha256": "09b8c2e2772a593ccafa6efee30e9d67d3489fc8170dccecdb14db4c46f17af8"
+    },
+    {
+      "path": "tablas_originales/10f0db3c1a11228a_TX6_3.species.tsv.gz",
+      "bytes": 359939,
+      "sha256": "0db6b69d564cbe1afcf6259a08b6cc702dd972f210f3742729f4ec802a996822"
+    },
+    {
+      "path": "tablas_originales/179933b7cbcd2f0a_CZ3_1.species.tsv.gz",
+      "bytes": 367425,
+      "sha256": "4ec2f45c16b90bf362dbd09ee25b5e9471b950ad7fda15143f07e4a36c5c10bf"
+    },
+    {
+      "path": "tablas_originales/193abed3a09d4516_CC1_2.species.tsv.gz",
+      "bytes": 364662,
+      "sha256": "e2e480fb0853807a596f694ccc5f5bd9bcc428071b5ad1c13e395afeb5b1edf2"
+    },
+    {
+      "path": "tablas_originales/2478c9950ee0f3a4_CZ6_1.species.tsv.gz",
+      "bytes": 368562,
+      "sha256": "22008ad3e6cd05c813053e48d8f32405295ef4b677d0924a63baf06735ba3cf2"
+    },
+    {
+      "path": "tablas_originales/278f895320c9c98f_CC1_3.species.tsv.gz",
+      "bytes": 365388,
+      "sha256": "febdbff46ed7f8381f1554287a72bed5875cc915197f85f9e94d285b3a1d6c60"
+    },
+    {
+      "path": "tablas_originales/2e913bb0640fc93e_CZ2_1.species.tsv.gz",
+      "bytes": 367912,
+      "sha256": "3b4823b51705a72c662b12a44ccee85d818a436607f49433c99f5a27cbc5ce0d"
+    },
+    {
+      "path": "tablas_originales/36bc310da77e4187_CZ2_2.species.tsv.gz",
+      "bytes": 367671,
+      "sha256": "dbc132f5596a8eed0628549fae08b51af1e7486e76f1648e0be9530a600842bc"
+    },
+    {
+      "path": "tablas_originales/3e73c5440d3ca573_CC2_2.species.tsv.gz",
+      "bytes": 367174,
+      "sha256": "63542eabfddece8fe87e2ba4f37d844db299ddd0e783005d3b7bf4107e2fb6fe"
+    },
+    {
+      "path": "tablas_originales/423e9cc91036dcc0_TX6_1.species.tsv.gz",
+      "bytes": 367010,
+      "sha256": "a84d057089ca8c5871334dfd2eb2d3767e88b7bb4f2d4951e88bae5b63616a9a"
+    },
+    {
+      "path": "tablas_originales/47b4a785e8d30423_CZ6_3.species.tsv.gz",
+      "bytes": 368315,
+      "sha256": "023a2ea8b547e8124c5243ca64940b7d03bf84d4b565c55114db26d133596338"
+    },
+    {
+      "path": "tablas_originales/4886906ff1a13821_TX4_1.species.tsv.gz",
+      "bytes": 364687,
+      "sha256": "9af6728e102f1cedb53b3c956d9bd4e015069502a74261b6bdc270476667e26f"
+    },
+    {
+      "path": "tablas_originales/48d720053cf28363_TX4_3.species.tsv.gz",
+      "bytes": 367652,
+      "sha256": "52245ebf27be3d4820075882fa4aae0ac0f33909f2bd9f810611a5c98c5d3e43"
+    },
+    {
+      "path": "tablas_originales/4b51a82637d89592_CZ5_1.species.tsv.gz",
+      "bytes": 369161,
+      "sha256": "70e117cc2540ded51a466fe58106398d30fd85893acc8b21fba5756d1e3a14c6"
+    },
+    {
+      "path": "tablas_originales/564e09660fef068a_TX5_1.species.tsv.gz",
+      "bytes": 365968,
+      "sha256": "6488dd56470d2dc211dc18a9ee4736d9c23bc1a73ed4c2ca480d2aa29a4e8824"
+    },
+    {
+      "path": "tablas_originales/5a933b64eedc1cb7_CZ6_2.species.tsv.gz",
+      "bytes": 364704,
+      "sha256": "3f90282aaba9d91a71a5dadb87372a0844f92e8e38b089cdb4c3753c8ff33e27"
+    },
+    {
+      "path": "tablas_originales/6d23320db36cf5b9_TX4_2.species.tsv.gz",
+      "bytes": 365139,
+      "sha256": "d598a6efcb99f044860917ea46cda9600b4e5ba8167a154eff93bd4e72572efb"
+    },
+    {
+      "path": "tablas_originales/6e1627e555916e3f_CC5_2.species.tsv.gz",
+      "bytes": 366887,
+      "sha256": "2b0338fd59be261d17324609e0552976e03a34b807bee62f75307f93907eb1cd"
+    },
+    {
+      "path": "tablas_originales/6e1b1f47d946296b_CC3_2.species.tsv.gz",
+      "bytes": 353701,
+      "sha256": "40a62081642bad770df4811765a077e771ebc5ec296da73d273a8e16403fc956"
+    },
+    {
+      "path": "tablas_originales/723420bbee237eac_TX5_3.species.tsv.gz",
+      "bytes": 367447,
+      "sha256": "6ecd17be6c9b504b92189be2edee7b7cee3037f066e1f4a3271266f366856887"
+    },
+    {
+      "path": "tablas_originales/72d3ee4ddff1e1a9_CC5_1.species.tsv.gz",
+      "bytes": 368834,
+      "sha256": "64866416227e383630ca777975ce3d3a9decaed5c092289bcc94053344958062"
+    },
+    {
+      "path": "tablas_originales/73c62c0f5452a455_TX1_2.species.tsv.gz",
+      "bytes": 369967,
+      "sha256": "36c9207d73df607b1206e9ad160edf30f8e682404def5c3feb3ab8c5dc1a2874"
+    },
+    {
+      "path": "tablas_originales/74919b395972c9ca_CC2_3.species.tsv.gz",
+      "bytes": 367526,
+      "sha256": "5443e83515e28848ac9b6450723b7821ff00449a97406bdf78b2a1d5e18b96db"
+    },
+    {
+      "path": "tablas_originales/7638ec3d665f74a1_CZ1_2.species.tsv.gz",
+      "bytes": 371321,
+      "sha256": "9387cb3930309c0a7fe66cf785a721e4d383993b71b9ec07b25f1fa68af3c20f"
+    },
+    {
+      "path": "tablas_originales/77495512e49499cc_TX3_2.species.tsv.gz",
+      "bytes": 369729,
+      "sha256": "82ee41031c1cc2c92cef34ceb31f94ab58fab8c12eb8ea10a0360ac50762a00e"
+    },
+    {
+      "path": "tablas_originales/77a7d8397858993c_CC4_3.species.tsv.gz",
+      "bytes": 366830,
+      "sha256": "84baa04a72d22a5bb482c5a70b2d628417908b87bf06f58ba41c071888fbeda3"
+    },
+    {
+      "path": "tablas_originales/793fde9f76674084_CC6_3.species.tsv.gz",
+      "bytes": 366658,
+      "sha256": "7f52248bfe3b90ce7169011a14f088e9ed0d3340662664faf7ea1b54c77cf11f"
+    },
+    {
+      "path": "tablas_originales/82368bfc430587d1_CZ4_1.species.tsv.gz",
+      "bytes": 368034,
+      "sha256": "ff2402308b9ea6814a0187537d20dd8862e970358d10964b08c5c4467add1555"
+    },
+    {
+      "path": "tablas_originales/879fd27efbff3a81_CC3_1.species.tsv.gz",
+      "bytes": 367256,
+      "sha256": "c8ad27040d0b743cf96a209b5a1d9ef5e58438a27c00db4e599d743e89408a9e"
+    },
+    {
+      "path": "tablas_originales/8b73ff965f429202_CZ2_3.species.tsv.gz",
+      "bytes": 368172,
+      "sha256": "e3f52886e202d1604ad53544673b9975e673f26278e009dcd57451b38380515d"
+    },
+    {
+      "path": "tablas_originales/8f0bce14a4a233c3_CC2_1.species.tsv.gz",
+      "bytes": 366684,
+      "sha256": "d3ba7255cec51533272ffe5c12c8dca3cac413257efe7fe04b7ec961b1e60bbf"
+    },
+    {
+      "path": "tablas_originales/94a4fd4d45980ba1_CC6_1.species.tsv.gz",
+      "bytes": 366401,
+      "sha256": "d4dcd278fa7a201cd55b897d744da77f94244cc2c860c004cce01610a0a9f70b"
+    },
+    {
+      "path": "tablas_originales/9bc00ed6a73bbbbe_TX3_3.species.tsv.gz",
+      "bytes": 364385,
+      "sha256": "3f08f05e266d5bd47b7acebac12150210471b27530507225e264103cc1d414fb"
+    },
+    {
+      "path": "tablas_originales/ac02232f74be3615_TX1_3.species.tsv.gz",
+      "bytes": 371338,
+      "sha256": "1cbbb885452bdabffda8ef4f7ac7cb472cfce8000c20052225381a7d8abef97b"
+    },
+    {
+      "path": "tablas_originales/af8d4a2eaf17f841_TX5_2.species.tsv.gz",
+      "bytes": 368054,
+      "sha256": "8e40ed38567c99d80676cf90652aebe947ab2f35a50401ee5241d300c56c81ce"
+    },
+    {
+      "path": "tablas_originales/afa59f00ba4ba1c2_TX3_1.species.tsv.gz",
+      "bytes": 364674,
+      "sha256": "009d6302b48825184785713dedce70ff000e38525270ad15fe6b2bf77ce85f6c"
+    },
+    {
+      "path": "tablas_originales/b0f8a12487692d33_CZ3_3.species.tsv.gz",
+      "bytes": 360564,
+      "sha256": "629430020f4b32e672470fa9e0345fde54ee9933867dc0c9dd43984b0c07285f"
+    },
+    {
+      "path": "tablas_originales/ba149c7aedd7a6d1_CZ3_2.species.tsv.gz",
+      "bytes": 366834,
+      "sha256": "8ce0cca0cf6f28d69d1e96d967324a2de14bd77375279743e563fa2e96dae5d0"
+    },
+    {
+      "path": "tablas_originales/bd3f87e608ab1638_CC4_2.species.tsv.gz",
+      "bytes": 365989,
+      "sha256": "ab476ee8108412b8601d43c3cf7fcdaab1b5b3224436434f2890cb4ea5e90b7a"
+    },
+    {
+      "path": "tablas_originales/cabd8b5dc263c57c_TX1_1.species.tsv.gz",
+      "bytes": 370599,
+      "sha256": "bc38b2dc366f084b9b1448d80171fd528aa92c184f87a63ee7e139b589bd00bf"
+    },
+    {
+      "path": "tablas_originales/d2fbe9d2fa60de49_CC3_3.species.tsv.gz",
+      "bytes": 363529,
+      "sha256": "ee9ec2f6c60e319dbf7f9a6bf081e41e4f7b548fb5ddce44a8084147bb95d852"
+    },
+    {
+      "path": "tablas_originales/dfbe61887a7ea582_CZ4_2.species.tsv.gz",
+      "bytes": 369939,
+      "sha256": "540f2e20256ff353dd3994a095e1e12fc65f22fc9a3c19f8e48f7ceb5e3ed700"
+    },
+    {
+      "path": "tablas_originales/e112ad6995d79cf1_CC5_3.species.tsv.gz",
+      "bytes": 366629,
+      "sha256": "f928e2343426dd2889de170dc3f38d6055e4ce47c6156591eb596e74c1f7323f"
+    },
+    {
+      "path": "tablas_originales/e2a7372287e3cffd_CZ5_2.species.tsv.gz",
+      "bytes": 365930,
+      "sha256": "fb61eae21fe6e67188eea0a6f66785ef6f6f5468dfbc9ecb23fa09cffca8934f"
+    },
+    {
+      "path": "tablas_originales/e4e48baa67d30f6e_CC4_1.species.tsv.gz",
+      "bytes": 368196,
+      "sha256": "6d48ee0cd41a37a0e793281d57069aadf2009bfea58708d17b2aa5250bb925a2"
+    },
+    {
+      "path": "tablas_originales/e83e6e48cf48efda_CZ5_3.species.tsv.gz",
+      "bytes": 366842,
+      "sha256": "378c17aa8c95f0b774720f17b54120a4261b9db91b159532e272d2412bca52b8"
+    },
+    {
+      "path": "tablas_originales/eff55dd9023a4363_CC6_2.species.tsv.gz",
+      "bytes": 365068,
+      "sha256": "747999577264a9f54330dc1942941cda2018cf6ee7268bc9e39d759f51031f7b"
+    },
+    {
+      "path": "tablas_originales/f32fe4b4c977fba8_CC1_1.species.tsv.gz",
+      "bytes": 366059,
+      "sha256": "ee5098b25375a826356b32245f1d547bcb00efbabfb9948ea25cc90a3b5a589c"
+    },
+    {
+      "path": "tablas_originales/fd42abe6d94542e5_CZ1_3.species.tsv.gz",
+      "bytes": 371453,
+      "sha256": "f2f90a72f36aaf8075b26c48bdc3e8f5b1e54bb7c87d8599025523fbded16cc3"
+    }
+  ]
+}
