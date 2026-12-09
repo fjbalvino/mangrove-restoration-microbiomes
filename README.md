@@ -178,3 +178,13 @@ Holm P < 0.05. Lack of support does not establish equivalence.
 ## Nitrogen depth / Profundidad de nitrógeno
 
 The nitrogen paired-depth pilot is now available as `10_02_run_nitrogen_depth.py`. It compares 20 and 40 cm with 5 cm across 17 paired profiles (49 KOs), retaining both the 98-test pilot correction and the combined 1,409-test correction. See [NITROGEN_DEPTH.md](docs/NITROGEN_DEPTH.md). This extends Results and Methods; Discussion is unchanged.
+
+## Separate Kaiju version of Figure 1
+
+[Kaiju v1](workflow/03_taxonomic_structure/kaiju/v1/README.md) adds a separate
+reanalysis from 22,220 bacterial/archaeal species taxids across 51 metagenomes.
+It explicitly excludes unclassified reads, validates the external inputs,
+reproduces the Kraken benchmark and recomputes Figure 1 B–D. The original Kraken
+scripts, contracts and figure workflow remain unchanged. See
+[TAXONOMIC_FIGURE1_KAIJU.md](docs/TAXONOMIC_FIGURE1_KAIJU.md) for provenance,
+methods, classification percentages and interpretation limits.

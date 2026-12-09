@@ -83,3 +83,13 @@ reporta progreso cada 30 segundos. Sus salidas quedan en `local_runs/functional_
 ## Nitrogen depth / Profundidad de nitrógeno
 
 El piloto de profundidad de nitrógeno está disponible en `10_02_run_nitrogen_depth.py`: 49 KOs, 17 perfiles emparejados y comparaciones 20/5 y 40/5 cm. Reporta Holm sobre 98 pruebas y la corrección conjunta de 1.409. Consulta [NITROGEN_DEPTH.md](docs/NITROGEN_DEPTH.md). Se actualizaron resultados y métodos; la discusión no cambió.
+
+## Versión independiente de Kaiju para la Figura 1
+
+[Kaiju v1](workflow/03_taxonomic_structure/kaiju/v1/README.md) incorpora una
+versión separada para 22.220 taxids de especie de Bacteria y Archaea en 51
+metagenomas. Excluye explícitamente las lecturas no clasificadas, comprueba las
+entradas externas, reproduce el benchmark de Kraken y recalcula la Figura 1 B–D.
+El código, los contratos y el flujo original de Kraken se conservan sin cambios.
+La procedencia, los métodos y los controles están en
+[TAXONOMIC_FIGURE1_KAIJU.md](docs/TAXONOMIC_FIGURE1_KAIJU.md).
