@@ -73,6 +73,8 @@ def main():
     parser.add_argument('--check-only', action='store_true')
     parser.add_argument('--precision-check', action='store_true',
                         help='Repeat the separately labelled 9,999-permutation check')
+    parser.add_argument('--panel-d-tests', action='store_true',
+                        help='Test the nine unique fractions and render the current annotated figure')
     parser.add_argument('--rscript', default='Rscript')
     parser.add_argument('--python', default=sys.executable)
     args = parser.parse_args()
@@ -106,6 +108,7 @@ def main():
             ZoneInfo('America/Mexico_City')).isoformat(),
             'argv': sys.argv, 'classification_rerun': False,
             'precision_check': args.precision_check,
+            'panel_d_tests': args.panel_d_tests,
             'python': sys.version, 'source_snapshot': 'code_snapshot'}
         (out / 'run.json').write_text(json.dumps(info, indent=2) + '\n')
         matrix = inputs / '13_Kaiju_especies_conteos_pares.tsv'
@@ -135,8 +138,17 @@ def main():
                      matrix, tables, tables], logs / '14_precision.log')
         command([args.python, ROOT / 'code/14_check_reference.py', out],
                 logs / '14_reference_checks.log')
-        command([args.python, ROOT / 'code/14_render_figura1_Kaiju.py',
-                 tables, out / 'figures'], logs / '14_render.log')
+        if args.panel_d_tests:
+            tests = out / '18_unique_fraction_tests'
+            command([args.rscript, ROOT / 'panel_d/18_test_unique_fractions.R',
+                     matrix, tables, tests], logs / '18_unique_fraction_tests.log')
+            command([args.python, ROOT / 'panel_d/18_validate_unique_fractions.py',
+                     matrix, tests], logs / '18_independent_validation.log')
+            command([args.python, ROOT / 'panel_d/18_render_figure1_Kaiju.py',
+                     tables, tests, out / 'figures'], logs / '18_render.log')
+        else:
+            command([args.python, ROOT / 'code/14_render_figura1_Kaiju.py',
+                     tables, out / 'figures'], logs / '14_render.log')
         status.write_text('COMPLETED\n')
         print('COMPLETED: ' + str(out), flush=True)
     except BaseException:
